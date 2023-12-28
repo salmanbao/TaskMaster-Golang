@@ -22,8 +22,9 @@
 go.work
 
 # env
-.env
 env.bash
 
 # docker-compose volume
 data/
+config.bat
+node_modules
